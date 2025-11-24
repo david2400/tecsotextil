@@ -1,0 +1,273 @@
+body{
+
+margin-top: 0px;
+background-repeat: no-repeat;
+background-image: url(img/tela.jpg);
+background-position: top,center;
+background-attachment: fixed;
+}
+
+#general{
+
+position:relative;
+width: 1024px;
+height: 600px;
+background-color: aqua;
+margin:auto;
+margin-bottom: 0px;
+
+
+
+-webkit-box-shadow: -2px -1px 30px -13px rgba(0,0,0,1);
+-moz-box-shadow: -2px -1px 30px -13px rgba(0,0,0,1);
+box-shadow: -2px -1px 30px -13px rgba(0,0,0,1);
+
+}
+
+
+#cabezote{
+
+width:1024px;
+height: 117px;
+background-color: white;
+
+}
+
+
+#logo a:link {
+
+float:left;
+width: 304px;
+height: 117px;
+background-image: url(img/logo.jpg);
+
+}
+
+#botonera{
+
+float:right;
+width: 696px;
+height: 117px;
+background-color:rgb(255, 255, 255);
+
+}
+
+
+#botonera {
+
+visibility:visible;
+
+}
+
+
+#botonera li{
+
+   margin-left: 0px;
+   float: left;
+   list-style-type:none;
+
+}
+
+#b1 a:link, #b1 a:visited{
+
+
+width: 162px;
+height: 117px;
+display:block;
+background-image:url(img/boton1e1.png);
+
+
+}
+
+
+#b1 a:hover{
+
+width: 162px;
+height: 117px;
+display: block;
+background-image:url(img/boton1e2.png);
+
+
+}
+
+
+#b2 a:link, #b1 a:visited{
+
+
+    width: 162px;
+    height: 117px;
+    display:block;
+    background-image:url(img/boton2e1.png);
+    
+    
+    }
+    
+    
+    #b2 a:hover{
+    
+    width: 162px;
+    height: 117px;
+    display: block;
+    background-image:url(img/boton2e2.png);
+    
+    
+    }
+
+
+
+    #b3 a:link, #b1 a:visited{
+
+
+        width: 162px;
+        height: 117px;
+        display:block;
+        background-image:url(img/boton3e1.png);
+        
+        
+        }
+        
+        
+        #b3 a:hover{
+        
+        width: 162px;
+        height: 117px;
+        display: block;
+        background-image:url(img/boton3e2.png);
+        
+        
+        }
+
+
+        #b4 a:link, #b1 a:visited{
+
+
+            width: 162px;
+            height: 117px;
+            display:block;
+            background-image:url(img/boton4e1.png);
+            
+            
+            }
+            
+            
+            #b4 a:hover{
+            
+            width: 162px;
+            height: 117px;
+            display: block;
+            background-image:url(img/boton4e2.png);
+            
+            
+            }
+
+
+ #contenido{
+
+
+float:left;
+width:1024px;
+height: 430px;
+background-color:rgb(255, 255, 255); 
+
+}
+
+
+h1{
+    padding-top: 7px;
+    font-family: 'Cabin', sans-serif;
+    font-size:28px;
+    font-style: normal;
+    font-variant: small-caps;
+    font-weight: 600;
+    text-align:center;
+    color:rgb(255, 255, 255);
+    
+
+}
+
+#tituloservicios{
+
+
+    width: 1024px;
+    height: 50px;
+    text-align: center;
+    background-color: rgb(10, 96, 136);
+  
+
+}
+
+#texto{
+
+float:right;
+width: 512px;
+height: 360px;
+background-color: rgb(255, 255, 255);
+
+
+}
+
+#imagen{
+
+float:right;
+width: 512px;
+height: 360px;
+background-color: rgb(227, 249, 255);
+
+}
+
+h2{
+    
+    padding-right: 50px;
+    padding-top:50px;
+    font-family: 'Cabin', sans-serif;
+    font-size:22px;
+    font-style: normal;
+    font-variant: small-caps;
+    font-weight: 600;
+    text-align:right;
+    color:rgb(26, 67, 153);
+
+
+}
+
+#textocontenido{
+
+   
+    width: 512px;
+    height: 360px;
+    text-align: center;
+  
+
+}
+
+
+
+
+h3{
+    
+    
+    padding-top:100px;
+    font-family: 'Cabin', sans-serif;
+    font-size:15px;
+    font-style: normal;
+    font-variant: small-caps;
+    font-weight: 600;
+    text-align:center;
+    color:rgb(2, 20, 37);
+
+
+}
+
+#piedepagina{
+
+    width: 1024px;
+    height: 73px;
+   
+    
+    }
+
+
+
+
+
+
